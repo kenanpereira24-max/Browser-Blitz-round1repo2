@@ -1,0 +1,19 @@
+{
+  "name": "browser-blitz-team-01",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test .hidden-tests/"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  },
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "playwright": "^1.58.2",
+    "playwright-core": "^1.58.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

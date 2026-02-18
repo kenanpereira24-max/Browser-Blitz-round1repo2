@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adopt - Interstellar Pets</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Adoption Center</h1>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="adopt.html">Adopt</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <input
+        type="text"
+        id="search-bar"
+        placeholder="Search pets..."
+        style="width: 5px"
+      />
+
+      <div
+        id="pet-grid"
+        style="display: flex; flex-direction: column; align-items: flex-end"
+      >
+        <div class="pet-card">
+          <h4>Void Cat</h4>
+          <button class="adopt-btn" data-pet="Void Cat">Adopt</button>
+        </div>
+        <div class="pet-card">
+          <h4>Star Dog</h4>
+          <button class="adopt-btn" data-pet="Star Dog">Adopt</button>
+        </div>
+        <div class="pet-card">
+          <h4>Moon Rat</h4>
+          <button class="adopt-btn" data-pet="Moon Rat">Adopt</button>
+        </div>
+      </div>
+      <div id="adoption-status"></div>
+    </main>
+    <footer>
+      <p style="letter-spacing: -5px">&copy; 3024 Interstellar Pets</p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

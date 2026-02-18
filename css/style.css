@@ -1,0 +1,37 @@
+body {
+    font-family: 'Times New Roman', serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    /* Visual Error 9: Header is fixed at the bottom instead of top */
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    /* Visual Error 10: Links have strike-through text decoration */
+    text-decoration: line-through;
+}
+
+.pet-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px;
+    /* Visual Error 11: Cards are completely transparent/invisible */
+    opacity: 0;
+}
+
+button {
+    /* Visual Error 12: Cursor is 'not-allowed' even though buttons work */
+    cursor: not-allowed;
+}
